@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "g5r.music.visualizer",
+  "machine": "EECB-59F5-0F0F-A70C-AACD-946D-23FD-73D3",
+  "customer": "Tan Do",
+  "plan": "forever",
+  "issued": 1796737212,
+  "expires": null,
+  "id": "54246c74-ea88-4774-9a0f-c539b44c86b3"
+ },
+ "signature": "pLOLZmz+ZK2ks6yKAGqaVC87tU9ayl/mmokR7870rDrirmdoCMdQZ184Na/e8HvwjWuqOazZsRZM9e4NG8y9CQ=="
+}
