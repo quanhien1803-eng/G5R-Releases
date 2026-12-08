@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "g5r.music.visualizer",
+  "machine": "61E6-8FE0-5AD8-F515-FE64-934B-4F1E-74E9",
+  "customer": "admin",
+  "plan": "1y",
+  "issued": 1796731420,
+  "expires": 1828267420,
+  "id": "1fba2bca-8323-4fe1-ae96-cf00182af9a1"
+ },
+ "signature": "sxHBua46HkE/owQthGLoga4+j+goqVF95KvJM5T+SnFw4dXVsA1hmFHSeu6XeXRJhXHYuuxfUwN++apwSxKSCQ=="
+}
