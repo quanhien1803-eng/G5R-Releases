@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "g5r.music.visualizer",
+  "machine": "0925-3C33-F4C6-0729-0092-85F3-372E-83F1",
+  "customer": "Triệu",
+  "plan": "forever",
+  "issued": 1796806470,
+  "expires": null,
+  "id": "3ab838b5-36e9-4f85-bf81-fd99ec69d16b"
+ },
+ "signature": "h0vK/jRR56DJYoyKUhtJUXcTzfwV+qxe4qrgve7/htbKAoKSRxOwrqWXnhRmn2fLTGGZXzZfpe4Ywu8OPW8VAw=="
+}
