@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "g5r.music.visualizer",
+  "machine": "CC7D-7E09-C6F3-2F4E-A2C8-EA41-0EF2-1266",
+  "customer": "Tam",
+  "plan": "forever",
+  "issued": 1796898382,
+  "expires": null,
+  "id": "6a512abb-2205-456d-97b3-60c7d6e5087e"
+ },
+ "signature": "6Ge9jzPrMRp8UuvjzPrKU+somvfTMo+dLTst2C3/a53YlR1qJYIzxo00mjyRyPye9roIMBU9TfYghbjPeY+UDw=="
+}
