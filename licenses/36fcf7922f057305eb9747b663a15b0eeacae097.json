@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "g5r.music.visualizer",
+  "machine": "9959-1B95-59E1-2867-E975-23B0-4A70-FF64",
+  "customer": "Tuan Kiet",
+  "plan": "forever",
+  "issued": 1797059297,
+  "expires": null,
+  "id": "c6bf0808-2ff1-46d9-8f62-28bc910e3dd7"
+ },
+ "signature": "hP9y/JUSxqNJz5cBbIqa4UIc3eBMa+UAdhb/sFmGvbtVSI/Mgpay+K/krU7Yrw5UB7SVSVnjsjq2nxVcvlKtCg=="
+}
